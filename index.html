@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Mooneèva — Your Aura, Your Style</title>
+    <link rel="icon" type="image/png" href="assets/images/logo.png" />
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+    <header class="site-header">
+        <div class="container header-inner">
+            <!-- Logo Section -->
+            <div class="brand">
+                <img src="assets/images/logo.png" alt="Mooneèva Logo" />
+                <div class="logo-text">
+                    <h1>Mooneèva</h1>
+                    <p>Your Aura, Your Style</p>
+                </div>
+            </div>
+            <nav class="main-nav">
+                <a href="index.html">Home</a>
+                <a href="shop.html" class="shop-blink">Shop</a>
+                <a href="about.html">About</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+            <div class="header-actions">
+                <button id="openCart" class="cart-btn">🛒 <span id="badge" class="cart-badge" style="display:none">0</span></button>
+                <button id="menuToggle" class="menu-toggle">☰</button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- HERO -->
+        <section class="hero">
+            <div class="container hero-inner">
+                <div class="hero-left">
+                    <h1>Mooneèva</h1>
+                    <p class="tag">Your Aura, Your Style</p>
+                    <p class="lead">Luxury crafted clothing designed to make your aura shine. Explore limited collections — timeless silhouettes, premium fabrics.</p>
+                    <div class="hero-cta">
+                        <a href="shop.html" class="btn btn-primary">Shop Now</a>
+                        <a href="#about" class="btn btn-outline">Learn More</a>
+                    </div>
+                </div>
+                <div class="hero-right">
+                    <img src="assets/images/hero.png" alt="Hero" class="hero-image">
+                </div>
+            </div>
+        </section>
+
+        <!-- FEATURED -->
+        <section class="container features">
+            <div class="feature">
+                <h3>Premium Fabric</h3>
+                <p>Exquisite textiles carefully curated for superior comfort, breathability, and lasting quality. Each fabric is chosen to enhance both feel and form.</p>
+            </div>
+            <div class="feature">
+                <h3>Sustainably Made</h3>
+                <p>Crafted in mindful, small-batch productions to minimize waste and uphold responsible craftsmanship — because true luxury respects both people and the planet.</p>
+            </div>
+            <div class="feature">
+                <h3>Exclusive Drops</h3>
+                <p>Limited-edition collections designed to celebrate individuality. Every release is a rare expression of timeless style and modern sophistication.</p>
+            </div>
+        </section>
+
+        <!-- COLLECTION PREVIEW -->
+        <section class="container preview">
+            <h2>Featured Collection</h2>
+            <div class="preview-grid" id="previewGrid"></div>
+        </section>
+
+        <!-- ABOUT BLURB -->
+        <section id="about" class="container about-blurb">
+            <div>
+                <h2>About Mooneèva</h2>
+                <p>Mooneèva is a contemporary luxury brand crafted for the modern connoisseur — individuals who value authenticity, refined craftsmanship, and understated elegance.</p>
+                <p>Every garment is thoughtfully designed and ethically produced, blending timeless tailoring with modern minimalism.</p>
+                <p>At Mooneèva, we believe true style is not loud — it’s confident, intentional, and deeply personal.</p>
+            </div>
+            <div>
+                <a href="about.html" class="btn btn-outline">Read Our Story</a>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <div class="footer-left">
+                © <span id="year"></span> Mooneèva, All rights reserved.<br>
+                <small class="dev-credit">
+                     <span>Website developed by</span>
+                     <a href="https://www.rkmatrix.co.in/" target="_blank" rel="noopener noreferrer" class="blink-link">
+                         RKMatrix Technologies
+                         (<span class="url-text">www.rkmatrix.co.in</span>)
+                     </a>
+                </small>
+            </div>
+            <div class="footer-right social-links">
+                <a href="https://www.instagram.com/house_of_mooneeva/" target="_blank" title="Instagram"><i class="fab fa-instagram"></i></a>
+                <a href="index.html" title="Facebook"><i class="fab fa-facebook-f"></i></a>
+                <a href="index.html" title="Pinterest"><i class="fab fa-pinterest-p"></i></a>
+            </div>
+        </div>
+    </footer>
+
+
+    <!-- Cart Drawer -->
+    <div id="cartDrawer" class="cart-drawer" aria-hidden="true">
+        <h3>Your Cart</h3>
+        <div id="cartItems"></div>
+        <div id="cartEmpty" class="cart-empty">Your cart is empty.</div>
+        <div class="cart-subtotal" id="cartSubtotal" style="display:none">Subtotal: <strong id="subtotalAmt">$0.00</strong></div>
+        <button id="checkoutBtn" class="btn btn-primary" style="display:none">Checkout</button>
+        <button id="closeCart" class="btn btn-outline">Close</button>
+    </div>
+
+    <script src="assets/js/app.js"></script>
+</body>
+</html>
